@@ -48,6 +48,17 @@ These are free to run yourself, but "free" means you handle setup, updates, and 
 | [MarkItDown](https://github.com/microsoft/markitdown) | Microsoft's tool for turning PDFs, Word, and Excel files into clean text AI can read | 202k | Medium | MIT |
 | [Firecrawl](https://github.com/firecrawl/firecrawl) | Lets an agent read websites | 221k | Advanced | AGPL |
 
+## Stay safe
+
+Most popular security projects are hacking tools for professionals. These are for protecting yourself.
+
+| Project | What it does | Stars | Level | License |
+|---|---|---|---|---|
+| [security-skills](https://github.com/atg06/security-skills) | Plain, defensive skills for scam payments, phishing emails, and hacked mailboxes. **Brand new, with almost no users yet.** We read the payment skill line by line, and our [payment-change-verification](agents/payment-change-verification) agent is based on it. | New | Easy to Medium | Apache 2.0 |
+| [SkillSpector](https://github.com/NVIDIA/SkillSpector) | NVIDIA's scanner that checks an AI skill for hidden or harmful instructions before you install it | 30k | Medium | Apache 2.0 |
+
+Free help from the US government: [CISA's small business guide](https://www.cisa.gov/audiences/small-and-medium-businesses/secure-your-business) and [NIST's quick-start guide](https://csrc.nist.gov/pubs/sp/1300/final).
+
 ## Get ideas
 
 | Project | What it does | Stars | Level | License |

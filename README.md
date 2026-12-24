@@ -25,9 +25,10 @@ A chat answers a question. An agent has a job. It knows your business, follows y
 | Wondering if a deal works | [deal-analyzer](agents/deal-analyzer) | The numbers, stress-tested |
 | Walking into calls cold | [research-scout](agents/research-scout) | A short brief with sources |
 | Paying for software you barely use | [app-rebuilder](agents/app-rebuilder) | Your own simpler version |
+| Worrying a payment request is a scam | [payment-change-verification](agents/payment-change-verification) | Hold or pay, how to check, and what to do if money already left |
 | **Something else** | [**custom-agent**](agents/custom-agent) | An agent that interviews you and builds yours |
 
-**Not a business owner?** Start with admin-assistant, research-scout, marketing-content (for your LinkedIn), or custom-agent.
+**Not a business owner?** Start with admin-assistant, payment-change-verification, research-scout, marketing-content (for your LinkedIn), or custom-agent.
 
 ## Sales agents by niche
 
