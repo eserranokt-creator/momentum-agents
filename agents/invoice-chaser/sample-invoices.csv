@@ -1,0 +1,8 @@
+invoice,customer,type,issued,due,amount,paid,notes
+1038,Palmetto Office Park,commercial,2026-12-10,2026-12-25,1850.00,0,"Accounts payable contact is Joan"
+1041,Angela F.,residential,2027-01-04,2027-01-04,679.50,679.50,"Paid in full"
+1043,R. Alvarez,residential,2027-01-12,2027-01-12,425.00,0,"Repeat customer, always pays"
+1044,T. Nguyen,residential,2027-01-28,2027-01-28,275.00,0,""
+1045,Citrus Row HOA,commercial,2027-01-25,2027-02-09,3200.00,0,""
+1046,J. Brooks,residential,2026-11-20,2026-11-20,620.00,0,"Says driveway still has stains. Asked twice for a re-clean."
+1047,M. Ortiz,residential,2027-01-20,2027-01-20,150.00,75.00,"Paid half, said rest was coming Friday"

@@ -1,0 +1,8 @@
+# Members' own business information stays on their computer
+my-business/*
+!my-business/README.md
+.env
+.env.*
+credentials.json
+token.json
+.DS_Store
