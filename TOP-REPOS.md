@@ -1,10 +1,10 @@
 # Top Repos
 
-The best free AI projects on GitHub for running a business, and who each one is for. Checked December 15, 2026. Star counts are rounded and change daily.
+The best free AI projects on GitHub for running a business, and who each one is for. Checked December 15, 2026, with additions checked December 24. Star counts are rounded and change daily.
 
 **How to read this:** stars show popularity, not safety or fit. We picked projects that are active, widely used, and useful to a small business. Momentum doesn't run or support them.
 
-**Easy** = no code. **Medium** = you'll use Claude Code or follow a setup guide. **Advanced** = get a technical person.
+**Easy** = no code, though you may install an app. **Medium** = you'll use Claude Code or follow a setup guide. **Advanced** = get a technical person.
 
 ## Start here
 
@@ -13,6 +13,27 @@ The best free AI projects on GitHub for running a business, and who each one is 
 | [Anthropic small-business plugin](https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business) | 44 skills for finance, sales, marketing, operations, and hiring, from the makers of Claude. **The best next step after this kit.** Install it in Cowork, then say "get me started". | 38k | Easy | Apache 2.0 |
 | [anthropics/skills](https://github.com/anthropics/skills) | Official example skills, including one that helps you write skills | 208k | Easy to Medium | Varies by skill |
 | [marketingskills](https://github.com/coreyhaines31/marketingskills) | Marketing skills: copy, SEO, ads, email, pricing, and launches | 67k | Medium | MIT |
+
+## Everyday apps
+
+Regular apps for your computer. No coding.
+
+| Project | What it does | Stars | Level | License |
+|---|---|---|---|---|
+| [Handy](https://github.com/cjpais/Handy) | Press a key, talk, and your words get typed into any app. Works offline, so your voice stays on your computer. It needs permission to use your microphone and type for you. | 44k | Easy | MIT |
+| [Meetily](https://github.com/Zackriya-Solutions/meetily) | Records, transcribes, and summarizes meetings on your own computer. Pairs well with the [admin-assistant](agents/admin-assistant) agent. The Mac app needs an Apple chip (M1 or newer). Some features are paid. | 34k | Easy | MIT |
+| [Stirling PDF](https://github.com/Stirling-Tools/Stirling-PDF) | Edits, merges, signs, and compresses PDFs | 100k | Easy | Mixed, read it |
+| [Invoice Builder](https://github.com/piratuks/invoice-builder) | Makes quotes and invoices on your computer, with no account or subscription. A smaller project, so keep backups. | 1.8k | Easy | MIT |
+
+**Before you record anyone:** get a clear yes from everybody in the conversation. Florida and several other states generally require it.
+
+## Research, video, and contracts
+
+| Project | What it does | Stars | Level | License |
+|---|---|---|---|---|
+| [last30days](https://github.com/mvanhorn/last30days-skill) | Finds what people are saying about a topic on Reddit, YouTube, X, and more. Start with the free sources. **Think twice before you connect your own social accounts.** | 87k | Medium | MIT |
+| [HyperFrames](https://github.com/heygen-com/hyperframes) | Makes and edits videos from a description. The browser version needs only a free HeyGen account, and heavier use costs money. | 113k | Easy | Apache 2.0 |
+| [Claude for Legal](https://github.com/anthropics/claude-for-legal) | Contract, employment, and privacy skills from the makers of Claude. Built for lawyers. **Everything it writes is a draft for an attorney to review,** not legal advice. | 10k | Medium | Apache 2.0 |
 
 ## Rebuild apps and websites
 
@@ -37,6 +58,7 @@ These are free to run yourself, but "free" means you handle setup, updates, and 
 | [Cal.diy](https://github.com/calcom/cal.diy) | Your booking page (from the Cal.com team) | 51k | Advanced | MIT |
 | [Chatwoot](https://github.com/chatwoot/chatwoot) | Live chat and a shared customer inbox | 42k | Advanced | Mostly MIT |
 | [Documenso](https://github.com/documenso/documenso) | E-signatures | 16k | Advanced | AGPL |
+| [Postiz](https://github.com/gitroomhq/postiz-app) | Your social media scheduler | 44k | Advanced | AGPL |
 | [Invoice Ninja](https://github.com/invoiceninja/invoiceninja) | Invoices, quotes, and time tracking | 11k | Advanced | Elastic 2.0 |
 
 ## Connect and automate
