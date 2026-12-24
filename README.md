@@ -29,6 +29,10 @@ A chat answers a question. An agent has a job. It knows your business, follows y
 
 **Not a business owner?** Start with admin-assistant, research-scout, marketing-content (for your LinkedIn), or custom-agent.
 
+## Sales agents by niche
+
+Some selling needs its own playbook. [sales-agents](sales-agents) has agents built for one industry at a time, starting with [local TV and streaming ads](sales-agents/local-tv-ctv-sales). You can [add your own niche](sales-agents/ADD-A-NICHE.md).
+
 ## What's in each folder
 
 | File | What it's for |
