@@ -5,6 +5,8 @@ Selling HVAC is not selling ad time. Each agent here knows one kind of selling: 
 | Niche | Agent | What it does |
 |---|---|---|
 | Local TV and streaming (CTV) ads | [local-tv-ctv-sales](local-tv-ctv-sales) | Pre-call briefs, proposals from rough notes, and renewal prep |
+| Home services | [home-services-sales](home-services-sales) | Estimate options, follow-up on quiet quotes, and call reviews |
+| Real estate | [real-estate-sales](real-estate-sales) | Lead replies, listing appointment prep, and listing copy with a fair housing check |
 | Yours | [Add a niche](ADD-A-NICHE.md) | Build one for the way you sell |
 
 **Don't see your niche?** Start with the general [sales-follow-up](../agents/sales-follow-up) agent. It works for almost any business.

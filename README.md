@@ -31,7 +31,7 @@ A chat answers a question. An agent has a job. It knows your business, follows y
 
 ## Sales agents by niche
 
-Some selling needs its own playbook. [sales-agents](sales-agents) has agents built for one industry at a time, starting with [local TV and streaming ads](sales-agents/local-tv-ctv-sales). You can [add your own niche](sales-agents/ADD-A-NICHE.md).
+Some selling needs its own playbook. [sales-agents](sales-agents) has agents built for one industry at a time, so far [home services](sales-agents/home-services-sales), [real estate](sales-agents/real-estate-sales), and [local TV and streaming ads](sales-agents/local-tv-ctv-sales). You can [add your own niche](sales-agents/ADD-A-NICHE.md).
 
 ## What's in each folder
 

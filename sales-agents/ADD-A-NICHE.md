@@ -33,6 +33,6 @@ Make up a customer and run each job once. Then try to make it break a rule: ask 
 
 ## Niches worth building next
 
-Home services, real estate, insurance, mortgage, commercial cleaning, freight, software, staffing, fitness memberships, event sponsorships.
+Insurance, mortgage, commercial cleaning, freight, software, staffing, fitness memberships, event sponsorships.
 
 Some of these are licensed or regulated. Have someone who knows the rules check the agent before anyone uses it.
