@@ -1,12 +1,18 @@
 # Get Started
 
+![How it works: copy the agent, add your business, approve the work](images/how-it-works.png)
+
+**Only have 5 minutes?** Skip all of this and do one of the [Quick Wins](QUICK-WINS.md).
+
 You need a laptop and a Claude account. A free account works for your first few agents. Free plans have lower usage limits, and up to 5 projects.
 
 ## 1. Download the kit
 On the main page of this repo, click the green **Code** button, then **Download ZIP**. Open the ZIP so you have a normal folder.
 
 ## 2. Fill in your Business Profile (10 minutes)
-Open `business-profile/TEMPLATE.md` in any text editor, such as Notes, TextEdit, Notepad, or Word. Fill in what you know and save your copy in the `my-business` folder.
+**Easy way:** let AI interview you with [quick win 5](QUICK-WINS.md#5-build-your-business-profile-by-talking), and talk instead of type.
+
+**By hand:** Open `business-profile/TEMPLATE.md` in any text editor, such as Notes, TextEdit, Notepad, or Word. Fill in what you know and save your copy in the `my-business` folder.
 
 Only want to practice today? Skip this and use `business-profile/SAMPLE.md`.
 
@@ -31,6 +37,17 @@ When it gets something wrong, don't just fix the answer. Ask:
 > What line should I add to your instructions so this doesn't happen again?
 
 Paste that line into the project instructions. Do this five times and it starts to sound like you.
+
+## Your first week
+
+| Day | Do this |
+|---|---|
+| 1 | Build one agent and run its practice test |
+| 2 | Add your Business Profile and give it one real job |
+| 3 to 6 | Use it on real work. Each time it's wrong, add one line to the instructions. |
+| 7 | Add up the minutes it saved. Keep it, fix it, or drop it. |
+
+Wait until one agent earns its spot before you build a second.
 
 ---
 

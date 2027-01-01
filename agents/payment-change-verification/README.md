@@ -1,5 +1,7 @@
 # Payment Change Verification Agent
 
+![Payment Scam Check: Hold or pay? Check before money moves](../../images/agents/payment-change-verification.png)
+
 Stops one of the most expensive scams in business: the email, text, or call that says "our bank details changed" or "send this payment now". It tells you to hold or go, walks you through checking it, and gives you a plan if the money already left.
 
 **Good for:** anyone who pays bills, runs payroll, or answers email for someone who does. It works for home buyers wiring a down payment, too.

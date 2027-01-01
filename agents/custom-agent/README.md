@@ -1,5 +1,7 @@
 # Custom Agent Builder
 
+![Custom Agent: It interviews you, then builds yours](../../images/agents/custom-agent.png)
+
 An agent that builds agents. It interviews you about a task, writes the instructions, and gives you tests.
 
 **Good for:** Any task the other agents don't cover.

@@ -1,5 +1,7 @@
 # Money Manager Agent
 
+![Money Manager: See where the money really went](../../images/agents/money-manager.png)
+
 Reads a transaction export and tells you what came in, what went out, and what looks off.
 
 **Good for:** Owners who wait until tax time to look. It also works for a household budget.

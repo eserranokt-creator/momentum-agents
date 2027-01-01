@@ -1,5 +1,7 @@
 # Quote Builder Agent
 
+![Quote Builder: Messy notes in, finished quote out](../../images/agents/quote-builder.png)
+
 Turns call notes into an itemized quote, with the math shown and the missing details flagged.
 
 **Good for:** Service businesses, contractors, consultants, and freelancers.

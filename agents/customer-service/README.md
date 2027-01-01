@@ -1,5 +1,7 @@
 # Customer Service Agent
 
+![Customer Service: Replies ready for you to send](../../images/agents/customer-service.png)
+
 Drafts replies to customer questions, bookings, and complaints using your prices and policies. Flags anything you need to handle yourself.
 
 **Good for:** Anyone answering the same texts and emails every day.

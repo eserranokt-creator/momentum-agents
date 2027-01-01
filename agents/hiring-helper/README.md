@@ -1,5 +1,7 @@
 # Hiring Helper Agent
 
+![Hiring Helper: Job post, interview kit, first 30 days](../../images/agents/hiring-helper.png)
+
 Helps you decide whether to hire, then writes the job post, interview kit, and first-30-days plan. You make every decision about people.
 
 **Good for:** Owners making an early hire, and managers building a team.

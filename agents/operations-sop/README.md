@@ -1,5 +1,7 @@
 # Operations and SOP Agent
 
+![Operations & SOPs: Get it out of your head, onto paper](../../images/agents/operations-sop.png)
+
 Interviews you about how you do something and turns it into steps someone else can follow.
 
 **Good for:** Anyone who is the only person who knows how.

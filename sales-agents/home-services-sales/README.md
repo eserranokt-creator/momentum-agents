@@ -1,5 +1,7 @@
 # Home Services Sales Agent
 
+![Home Services Sales: Win more estimates, no pressure](../../images/agents/home-services-sales.png)
+
 Helps you win more estimates without the pressure: prep for the visit, lay out clear options, follow up on quotes that went quiet, and learn from calls you lost.
 
 **Good for:** HVAC, roofing, plumbing, electrical, remodeling, landscaping, pools, pest control, and cleaning.

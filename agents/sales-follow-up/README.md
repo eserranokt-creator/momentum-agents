@@ -1,5 +1,7 @@
 # Sales Follow-Up Agent
 
+![Sales Follow-Up: Who to contact today, and what to say](../../images/agents/sales-follow-up.png)
+
 Sorts your leads, tells you who to contact today, and writes the message.
 
 **Good for:** Anyone with leads sitting in a list, inbox, or notebook.

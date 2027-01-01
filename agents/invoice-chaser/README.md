@@ -1,5 +1,7 @@
 # Invoice Chaser Agent
 
+![Invoice Chaser: Who owes you, and how to ask](../../images/agents/invoice-chaser.png)
+
 Works out who owes you, how late they are, and what to say. Spots disputes before you chase the wrong person.
 
 **Good for:** Anyone who sends invoices and hates asking for the money.

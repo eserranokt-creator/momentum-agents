@@ -1,5 +1,7 @@
 # Real Estate Sales Agent
 
+![Real Estate Sales: Faster replies, sharper listings](../../images/agents/real-estate-sales.png)
+
 Helps licensed agents answer leads faster, walk into listing appointments with the numbers ready, and write listing descriptions that are accurate and checked for fair housing problems.
 
 **Good for:** real estate agents, teams, and brokers.

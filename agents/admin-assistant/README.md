@@ -1,5 +1,7 @@
 # Admin Assistant Agent
 
+![Admin Assistant: Inbox, notes, and a plan for the day](../../images/agents/admin-assistant.png)
+
 Sorts emails, notes, and brain dumps into priorities, drafts, and a plan for the day. Watches for scams.
 
 **Good for:** Everyone, whether or not you own a business.

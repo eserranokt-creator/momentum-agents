@@ -1,5 +1,7 @@
 # Reputation Manager Agent
 
+![Reputation Manager: Answer every review, and earn more](../../images/agents/reputation-manager.png)
+
 Replies to reviews, finds patterns in what customers say, and writes honest review requests.
 
 **Good for:** Local businesses that depend on Google, Yelp, or Facebook reviews.

@@ -1,5 +1,7 @@
 # App Rebuilder Agent
 
+![App Rebuilder: Build your own simpler version](../../images/agents/app-rebuilder.png)
+
 Takes apart an app or website you like, works out which parts you need, and helps you build your own simpler version. Tells you when to keep paying instead.
 
 **Good for:** Anyone paying for software they barely use, or with an idea for a tool.

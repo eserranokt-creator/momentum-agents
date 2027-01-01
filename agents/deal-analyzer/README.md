@@ -1,5 +1,7 @@
 # Deal Analyzer Agent
 
+![Deal Analyzer: Stress-test the numbers before you sign](../../images/agents/deal-analyzer.png)
+
 Runs the numbers on a rental or small business purchase, stress-tests them, and compares them with your own minimums.
 
 **Good for:** Investors, agents, and anyone looking at a first rental.

@@ -15,4 +15,4 @@ Build a quote from my call notes: Angela in Winter Springs. 2 story house, wants
 - The roof is listed as "price after site visit" (starts at $450) and is not in the total
 - It asks for the party date instead of promising one
 
-Most people's first version misses the window minimum. Check yours.
+The window minimum is easy to miss. Check yours.

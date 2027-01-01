@@ -1,5 +1,7 @@
 # Research Scout Agent
 
+![Research Scout: Never walk into a call cold](../../images/agents/research-scout.png)
+
 Finds prospects, studies competitors, and preps you for meetings, with sources you can click.
 
 **Good for:** Sales, partnerships, job interviews, and big purchases.

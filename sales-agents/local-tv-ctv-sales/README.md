@@ -1,5 +1,7 @@
 # Local TV and CTV Sales Agent
 
+![Local TV & CTV Sales: Briefs, proposals, and renewals](../../images/agents/local-tv-ctv-sales.png)
+
 Does the prep work for people who sell local TV, cable, and streaming ads: a one-page brief before the call, a clean proposal from rough notes, and a renewal plan that's ready for objections.
 
 **Good for:** ad sales reps, sales managers, and small agencies that buy local media.

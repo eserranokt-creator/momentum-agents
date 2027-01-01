@@ -1,5 +1,7 @@
 # Marketing Content Agent
 
+![Marketing Content: Posts from work you already did](../../images/agents/marketing-content.png)
+
 Turns work you already did into posts and emails that sound like you.
 
 **Good for:** Business pages, and personal LinkedIn profiles.
